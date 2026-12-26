@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-26T03:47:02.094102",
+  "timestamp": "2026-12-26T12:05:25.284148",
   "markets": {
     "INDIAN_STOCKS": [
       {
@@ -163,82 +163,82 @@
     "RELIANCE.NS": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:02.469100"
+      "timestamp": "2026-12-26T12:05:25.576185"
     },
     "TCS.NS": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:02.784222"
+      "timestamp": "2026-12-26T12:05:25.785874"
     },
     "HDFCBANK.NS": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:03.124533"
+      "timestamp": "2026-12-26T12:05:26.026117"
     },
     "INFY.NS": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:03.434362"
+      "timestamp": "2026-12-26T12:05:26.245036"
     },
     "ITC.NS": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:03.753039"
+      "timestamp": "2026-12-26T12:05:26.467266"
     },
     "AAPL": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:03.991271"
+      "timestamp": "2026-12-26T12:05:26.583598"
     },
     "MSFT": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:04.207099"
+      "timestamp": "2026-12-26T12:05:26.701437"
     },
     "GOOGL": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:04.437313"
+      "timestamp": "2026-12-26T12:05:26.804132"
     },
     "TSLA": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:04.642882"
+      "timestamp": "2026-12-26T12:05:26.955032"
     },
     "NVDA": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:04.877821"
+      "timestamp": "2026-12-26T12:05:27.074509"
     },
     "BTC-USD": {
       "price": 79291.10308692191,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:05.098938"
+      "timestamp": "2026-12-26T12:05:27.175609"
     },
     "ETH-USD": {
       "price": 2684.9897341603187,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:05.319596"
+      "timestamp": "2026-12-26T12:05:27.315517"
     },
     "SOL-USD": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:05.534717"
+      "timestamp": "2026-12-26T12:05:27.436183"
     },
     "^NSEI": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:05.768212"
+      "timestamp": "2026-12-26T12:05:27.567753"
     },
     "^GSPC": {
       "price": 83.90592919250996,
       "change_pct": 0.0,
-      "timestamp": "2026-12-26T03:47:05.995563"
+      "timestamp": "2026-12-26T12:05:27.688855"
     }
   },
   "activity_log": [
     {
-      "timestamp": "2026-12-26T03:47:02.469107",
+      "timestamp": "2026-12-26T12:05:25.576192",
       "symbol": "RELIANCE.NS",
       "market": "INDIAN_STOCKS",
       "price": 83.90592919250996,
@@ -247,7 +247,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:02.784228",
+      "timestamp": "2026-12-26T12:05:25.785881",
       "symbol": "TCS.NS",
       "market": "INDIAN_STOCKS",
       "price": 83.90592919250996,
@@ -256,7 +256,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:03.124539",
+      "timestamp": "2026-12-26T12:05:26.026124",
       "symbol": "HDFCBANK.NS",
       "market": "INDIAN_STOCKS",
       "price": 83.90592919250996,
@@ -265,7 +265,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:03.434368",
+      "timestamp": "2026-12-26T12:05:26.245043",
       "symbol": "INFY.NS",
       "market": "INDIAN_STOCKS",
       "price": 83.90592919250996,
@@ -274,7 +274,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:03.753046",
+      "timestamp": "2026-12-26T12:05:26.467272",
       "symbol": "ITC.NS",
       "market": "INDIAN_STOCKS",
       "price": 83.90592919250996,
@@ -283,7 +283,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:03.991279",
+      "timestamp": "2026-12-26T12:05:26.583605",
       "symbol": "AAPL",
       "market": "US_STOCKS",
       "price": 83.90592919250996,
@@ -292,7 +292,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:04.207107",
+      "timestamp": "2026-12-26T12:05:26.701444",
       "symbol": "MSFT",
       "market": "US_STOCKS",
       "price": 83.90592919250996,
@@ -301,7 +301,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:04.437319",
+      "timestamp": "2026-12-26T12:05:26.804139",
       "symbol": "GOOGL",
       "market": "US_STOCKS",
       "price": 83.90592919250996,
@@ -310,7 +310,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:04.642889",
+      "timestamp": "2026-12-26T12:05:26.955039",
       "symbol": "TSLA",
       "market": "US_STOCKS",
       "price": 83.90592919250996,
@@ -319,7 +319,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:04.877829",
+      "timestamp": "2026-12-26T12:05:27.074516",
       "symbol": "NVDA",
       "market": "US_STOCKS",
       "price": 83.90592919250996,
@@ -328,7 +328,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:05.098947",
+      "timestamp": "2026-12-26T12:05:27.175617",
       "symbol": "BTC-USD",
       "market": "CRYPTO",
       "price": 79291.10308692191,
@@ -337,7 +337,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:05.319605",
+      "timestamp": "2026-12-26T12:05:27.315526",
       "symbol": "ETH-USD",
       "market": "CRYPTO",
       "price": 2684.9897341603187,
@@ -346,7 +346,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:05.534723",
+      "timestamp": "2026-12-26T12:05:27.436192",
       "symbol": "SOL-USD",
       "market": "CRYPTO",
       "price": 83.90592919250996,
@@ -355,7 +355,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:05.768220",
+      "timestamp": "2026-12-26T12:05:27.567762",
       "symbol": "^NSEI",
       "market": "INDICES",
       "price": 83.90592919250996,
@@ -364,7 +364,7 @@
       "signal": "WAIT"
     },
     {
-      "timestamp": "2026-12-26T03:47:05.995570",
+      "timestamp": "2026-12-26T12:05:27.688862",
       "symbol": "^GSPC",
       "market": "INDICES",
       "price": 83.90592919250996,
