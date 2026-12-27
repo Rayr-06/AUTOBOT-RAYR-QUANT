@@ -1,8 +1,8 @@
 {
-  "timestamp": "2026-12-26T21:12:37.383315",
+  "timestamp": "2026-12-27T03:21:16.315067",
   "bot": {
     "running": true,
-    "last_run": "2026-12-26T21:12:37.383317"
+    "last_run": "2026-12-27T03:21:16.315071"
   },
   "account": {
     "equity": 10000,
@@ -74,22 +74,22 @@
       "regime": "TRENDING"
     },
     "BTC-USD": {
-      "score": 43.25,
-      "price": 49407.14,
+      "score": 24.0,
+      "price": 79291.10308692191,
       "signal": "WAIT",
-      "regime": "VOLATILE"
+      "regime": "TRENDING"
     },
     "ETH-USD": {
-      "score": 49.25,
-      "price": 1577.06,
+      "score": 24.0,
+      "price": 2684.9897341603187,
       "signal": "WAIT",
-      "regime": "VOLATILE"
+      "regime": "TRENDING"
     },
     "SOL-USD": {
-      "score": 50.75,
-      "price": 60.33,
-      "signal": "HOLD",
-      "regime": "VOLATILE"
+      "score": 24.0,
+      "price": 83.90592919250996,
+      "signal": "WAIT",
+      "regime": "TRENDING"
     },
     "^NSEI": {
       "score": 24.0,
